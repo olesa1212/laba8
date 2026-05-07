@@ -1,8 +1,8 @@
 public class Main{
     public static void main(String[] args){
-        Person person = new Person("Ivan", "Ivanovich", 2006);
-        Car car = new Car("Volvo", 2004, 3.4);
-        Book book = new Book("Volvo Book", "Avtor Knigi", 2005);
+        Person person = new Person("Olesya", "Sergeevna", 2006);
+        Car car = new Car("BMW", 2012, 3.4);
+        Book book = new Book("Mk", "Anna Kli", 2000);
         person.Info();
         car.Info();
         book.Info();
